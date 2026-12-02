@@ -127,6 +127,13 @@ Analyzed supermarket sales using Pivot Tables, Pivot Charts, KPI cards, slicers,
 - Data Cleaning · ETL Concepts
 - Git · GitHub · Docker
 
+**Exploring / Currently Learning (Epsor-aligned)**
+
+- Metabase · Google BigQuery
+- A/B Testing & Experiment Analysis
+- Amplitude · Segment · Fivetran
+- These are learning interests, **not yet verified hands-on project experience**.
+
 **Generative AI & RAG**
 
 - Ollama · Llama 3.2
