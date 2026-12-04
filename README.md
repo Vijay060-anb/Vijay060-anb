@@ -127,6 +127,20 @@ Analyzed supermarket sales using Pivot Tables, Pivot Charts, KPI cards, slicers,
 - Data Cleaning · ETL Concepts
 - Git · GitHub · Docker
 
+**BI Engineering & Data Quality (RATP Dev-aligned)**
+
+- SQL · SQL Server · PostgreSQL · Power BI · Tableau
+- Dimensional Data Modeling · Star Schema · Facts & Dimensions
+- dbt · Snowflake · Python · Git / GitHub
+- KPI Automation · Data Validation · Data Reconciliation
+- BI Reporting · Data Dictionaries · Metric Documentation
+- Troubleshooting & Root Cause Analysis · Business Stakeholder Reporting
+
+**Tools to Explore (not claimed as hands-on experience)**
+
+- Qlik Cloud · Qlik Application Maintenance / Deployment
+- Agile / Scrum delivery for BI applications
+
 **Exploring / Currently Learning (Epsor-aligned)**
 
 - Metabase · Google BigQuery
